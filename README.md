@@ -87,7 +87,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 
 <img width="1870" height="992" alt="Screenshot 2026-11-10 143639" src="https://github.com/user-attachments/assets/32e5a009-db98-49e0-90da-2d76ac06369f" />
-## Viva-Voce Questions
+ Viva-Voce Questions
 
 •	What is a Half Adder, and what are its limitations compared to a Full Adder?
 
