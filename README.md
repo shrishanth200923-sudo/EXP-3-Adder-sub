@@ -135,15 +135,8 @@ o	Borrow
 •	Confirm that Carry and Borrow never both go high for the same input pair, since they represent different (AND vs A'B) conditions.
 
 The waveform should agree with the truth table.
-```
-Time=0 A=0 B=0 | Sum=0 Carry=0 | Diff=0 Borrow=0
-Time=10 A=0 B=1 | Sum=1 Carry=0 | Diff=1 Borrow=1
-Time=20 A=1 B=0 | Sum=1 Carry=0 | Diff=1 Borrow=0
-Time=30 A=1 B=1 | Sum=0 Carry=1 | Diff=0 Borrow=0
-$finish called from file "half_add_sub_tb.v", line 38.
-$finish at simulation time 40
-           V C S   S i m u l a t i o n   R e p o r t
-```
+<img width="870" height="216" alt="image" src="https://github.com/user-attachments/assets/a4a95b21-bc13-417f-8849-09dbb2f37016" />
+
 
 ### Expected Result
 
